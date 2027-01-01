@@ -1,0 +1,11 @@
+services:
+  mlops-model-monitoring-platform:
+    build: .
+    image: mlops-model-monitoring-platform:latest
+    ports:
+      - "8000:8000"
+    environment:
+      MLOPS_MODEL_MONITORING_PLATFORM_HOST: "0.0.0.0"
+      MLOPS_MODEL_MONITORING_PLATFORM_PORT: "8000"
+      MLOPS_MODEL_MONITORING_PLATFORM_LOG_LEVEL: "INFO"
+    restart: unless-stopped

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlops-model-monitoring-platform"
+version = "1.0.0"
+description = "A model monitoring toolkit for data-quality checks, population stability index drift detection, prediction summaries, and alert generation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Deepak Vemula"}]
+keywords = ["mlops", "model-monitoring", "data-drift", "psi", "data-quality", "python"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+mlops-model-monitoring-platform = "model_monitoring.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Deepak-vem/mlops-model-monitoring-platform"
+Repository = "https://github.com/Deepak-vem/mlops-model-monitoring-platform"
+Issues = "https://github.com/Deepak-vem/mlops-model-monitoring-platform/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
